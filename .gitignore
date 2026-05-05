@@ -8,14 +8,14 @@ venv/
 env/
 .env
 
-data/raw/*
-!data/raw/.gitkeep
+# data/raw/*
+# !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
-outputs/figures/*
-!outputs/figures/.gitkeep
-outputs/tables/*
-!outputs/tables/.gitkeep
+# outputs/figures/*
+# !outputs/figures/.gitkeep
+# outputs/tables/*
+# !outputs/tables/.gitkeep
 outputs/.matplotlib/
 
 *.log
